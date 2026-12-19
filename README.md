@@ -1,10 +1,10 @@
 # Math Objects in Blender
 
-A couple Blender Python scripts for making fun objects in topology/geometry like the Hopf fibration and Antoine's necklace. 
+A couple Blender Python scripts for making fun objects in topology/geometry like the Hopf fibration and Antoine's necklace. Note that ChatGPT was used to generate the code in these Blender scripts, and also notably the Sphere Eversion script draws heavily from work done in Michael McGuffin's sphereEversion 0.4 adaptation, Geometry Center / Silvio Levy (source: https://profs.etsmtl.ca/mmcguffin/eversion/). All of the scripts are designed for the EEVEE renderer. 
 
-| Antoine's necklace | Hopf fibration |
-| --- | --- |
-| ![Depth-2 Antoine's necklace](previews/antoines_necklace.png) | ![Depth-3 Antoine's necklace](previews/antoines_necklace2.png) |
+| Antoine's necklace |
+| --- |
+| ![Depth-2 Antoine's necklace](previews/antoines_necklace.png) |
 
 | Script | What it makes | Settings to try |
 | --- | --- | --- |
